@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A patient's rating of a doctor or centre, as published in the app.

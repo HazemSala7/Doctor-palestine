@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "clinic_dr_alla" "\0"
+            VALUE "FileDescription", "tabebak" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "clinic_dr_alla" "\0"
+            VALUE "InternalName", "tabebak" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "clinic_dr_alla.exe" "\0"
-            VALUE "ProductName", "clinic_dr_alla" "\0"
+            VALUE "OriginalFilename", "tabebak.exe" "\0"
+            VALUE "ProductName", "tabebak" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

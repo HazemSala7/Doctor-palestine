@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/services/apis.dart';
+import 'package:tabebak/services/apis.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 

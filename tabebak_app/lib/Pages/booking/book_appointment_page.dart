@@ -1,13 +1,13 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/page_header.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/booking_widgets.dart';
-import 'package:clinic_dr_alla/Pages/booking/my_appointments_page.dart';
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/page_header.dart';
+import 'package:tabebak/Components/ui_kit.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/booking_widgets.dart';
+import 'package:tabebak/Pages/booking/my_appointments_page.dart';
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter/material.dart';
 
 /// Patient picks a day, a free slot and leaves a name and phone.

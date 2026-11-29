@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/booking_widgets.dart' show kCancelledColor;
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/booking_widgets.dart' show kCancelledColor;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:image_picker/image_picker.dart';

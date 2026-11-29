@@ -1,6 +1,6 @@
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
-import 'package:clinic_dr_alla/data/app_config.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
+import 'package:tabebak/data/app_config.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

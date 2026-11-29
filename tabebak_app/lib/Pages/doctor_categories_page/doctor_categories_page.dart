@@ -1,10 +1,10 @@
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/animations/animations.dart';
 import 'dart:convert';
-import 'package:clinic_dr_alla/Components/custom_app_bar/custom_app_bar.dart';
-import 'package:clinic_dr_alla/Pages/clinics_page/clinics_page.dart';
-import 'package:clinic_dr_alla/model/doctor_category_model.dart';
-import 'package:clinic_dr_alla/services/apis.dart';
+import 'package:tabebak/Components/custom_app_bar/custom_app_bar.dart';
+import 'package:tabebak/Pages/clinics_page/clinics_page.dart';
+import 'package:tabebak/model/doctor_category_model.dart';
+import 'package:tabebak/services/apis.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 

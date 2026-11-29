@@ -1,17 +1,17 @@
-import 'package:clinic_dr_alla/data/blocks.dart';
-import 'package:clinic_dr_alla/Components/emoji.dart';
+import 'package:tabebak/data/blocks.dart';
+import 'package:tabebak/Components/emoji.dart';
 import 'dart:math' as math;
 import 'dart:ui';
 
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Local/Model/FavoriteItem/FavoriteItem.dart';
-import 'package:clinic_dr_alla/Local/Provider/favourite_provider/favourite_provider.dart';
-import 'package:clinic_dr_alla/Pages/places/place_details_page.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Local/Model/FavoriteItem/FavoriteItem.dart';
+import 'package:tabebak/Local/Provider/favourite_provider/favourite_provider.dart';
+import 'package:tabebak/Pages/places/place_details_page.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/repository.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';

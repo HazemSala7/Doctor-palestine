@@ -1,6 +1,6 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/data/repository.dart';
 import 'package:flutter/material.dart';
 
 /// Animated brand intro: the logo springs in over drifting bubbles,

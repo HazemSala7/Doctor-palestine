@@ -1,10 +1,10 @@
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/page_header.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/booking_widgets.dart';
-import 'package:clinic_dr_alla/Pages/doctor_portal/photo_field.dart';
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/doctor_page.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/page_header.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/booking_widgets.dart';
+import 'package:tabebak/Pages/doctor_portal/photo_field.dart';
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/doctor_page.dart';
 import 'package:flutter/material.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 

@@ -1,5 +1,5 @@
 import 'package:fancy_shimmer_image/fancy_shimmer_image.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
+import 'package:tabebak/Constants/app_theme.dart';
 import 'package:flutter/material.dart';
 
 class CategoryCard extends StatelessWidget {

@@ -1,7 +1,7 @@
-import 'package:clinic_dr_alla/Pages/home_page/tabs/account-screen/account-screen.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
-import 'package:clinic_dr_alla/data/app_config.dart';
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/Pages/home_page/tabs/account-screen/account-screen.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
+import 'package:tabebak/data/app_config.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';

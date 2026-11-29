@@ -1,22 +1,22 @@
-import 'package:clinic_dr_alla/Components/emoji.dart';
+import 'package:tabebak/Components/emoji.dart';
 import 'dart:async';
 
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/explore/explore_pages.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/jobs_banner.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
-import 'package:clinic_dr_alla/Pages/places/places_page.dart';
-import 'package:clinic_dr_alla/data/app_config.dart';
-import 'package:clinic_dr_alla/data/demo_data.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
-import 'package:clinic_dr_alla/model/slider_model.dart';
-import 'package:clinic_dr_alla/services/functions.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/ui_kit.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/explore/explore_pages.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/jobs_banner.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/vip_spotlight.dart';
+import 'package:tabebak/Pages/places/places_page.dart';
+import 'package:tabebak/data/app_config.dart';
+import 'package:tabebak/data/demo_data.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/repository.dart';
+import 'package:tabebak/model/slider_model.dart';
+import 'package:tabebak/services/functions.dart';
 import 'package:flutter/material.dart';
 
 class MainScreen extends StatefulWidget {

@@ -1,6 +1,6 @@
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/repository.dart' show kUseDemoData;
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/repository.dart' show kUseDemoData;
 import 'package:flutter/widgets.dart' show StringCharacters;
 
 /// Someone on a doctor's or centre's team, as entered on the dashboard.

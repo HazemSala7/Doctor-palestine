@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/Pages/doctor_portal/doctor_dashboard_page.dart';
+import 'package:tabebak/Pages/doctor_portal/doctor_dashboard_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;

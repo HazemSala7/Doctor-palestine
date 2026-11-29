@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/models.dart' show mediaUrl;
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/models.dart' show mediaUrl;
 
 class NamedOption {
   final int id;

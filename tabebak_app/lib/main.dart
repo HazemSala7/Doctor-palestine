@@ -1,11 +1,11 @@
-import 'package:clinic_dr_alla/data/blocks.dart';
-import 'package:clinic_dr_alla/Local/Provider/favourite_provider/favourite_provider.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/home_page/home_page.dart';
-import 'package:clinic_dr_alla/Pages/splash/splash_screen.dart';
+import 'package:tabebak/data/blocks.dart';
+import 'package:tabebak/Local/Provider/favourite_provider/favourite_provider.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/home_page/home_page.dart';
+import 'package:tabebak/Pages/splash/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:clinic_dr_alla/l10n/app_localizations.dart';
+import 'package:tabebak/l10n/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';

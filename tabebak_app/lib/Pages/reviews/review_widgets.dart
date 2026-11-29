@@ -1,12 +1,12 @@
-import 'package:clinic_dr_alla/data/blocks.dart';
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/booking_widgets.dart';
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/reviews.dart';
+import 'package:tabebak/data/blocks.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/ui_kit.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/booking_widgets.dart';
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/reviews.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 

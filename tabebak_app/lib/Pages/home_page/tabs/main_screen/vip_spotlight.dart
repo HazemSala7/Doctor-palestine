@@ -1,11 +1,11 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/book_appointment_page.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
-import 'package:clinic_dr_alla/data/app_config.dart';
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/ui_kit.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/book_appointment_page.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/home_ad_carousel.dart';
+import 'package:tabebak/data/app_config.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter/material.dart';
 
 const _gold = [Color(0xFFFFE082), Color(0xFFE0A800), Color(0xFFB8860B)];

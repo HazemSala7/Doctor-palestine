@@ -1,11 +1,11 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:clinic_dr_alla/Pages/doctor_portal/doctor_page_editor.dart';
-import 'package:clinic_dr_alla/Pages/doctor_portal/doctor_reels_page.dart';
-import 'package:clinic_dr_alla/Pages/doctor_portal/doctor_team_page.dart';
-import 'package:clinic_dr_alla/data/booking.dart' show ApiException;
-import 'package:clinic_dr_alla/data/doctor_page.dart';
+import 'package:tabebak/Pages/doctor_portal/doctor_page_editor.dart';
+import 'package:tabebak/Pages/doctor_portal/doctor_reels_page.dart';
+import 'package:tabebak/Pages/doctor_portal/doctor_team_page.dart';
+import 'package:tabebak/data/booking.dart' show ApiException;
+import 'package:tabebak/data/doctor_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;

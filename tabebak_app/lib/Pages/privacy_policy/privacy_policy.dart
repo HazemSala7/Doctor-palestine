@@ -1,5 +1,5 @@
-import 'package:clinic_dr_alla/Components/settings_text_page.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
+import 'package:tabebak/Components/settings_text_page.dart';
+import 'package:tabebak/data/repository.dart';
 import 'package:flutter/material.dart';
 
 /// Privacy policy, written on the dashboard's settings page.

@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/services/apis.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/services/apis.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 

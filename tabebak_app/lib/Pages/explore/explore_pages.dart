@@ -1,13 +1,13 @@
-import 'package:clinic_dr_alla/Components/emoji.dart';
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/page_header.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/places/places_page.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
+import 'package:tabebak/Components/emoji.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/page_header.dart';
+import 'package:tabebak/Components/ui_kit.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/places/places_page.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/repository.dart';
 import 'package:flutter/material.dart';
 
 class CitiesScreen extends StatelessWidget {

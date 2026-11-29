@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-import 'package:clinic_dr_alla/data/app_config.dart';
-import 'package:clinic_dr_alla/data/demo_data.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/services/apis.dart';
-import 'package:clinic_dr_alla/services/functions.dart';
+import 'package:tabebak/data/app_config.dart';
+import 'package:tabebak/data/demo_data.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/services/apis.dart';
+import 'package:tabebak/services/functions.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 

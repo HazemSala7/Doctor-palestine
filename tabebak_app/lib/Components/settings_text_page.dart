@@ -1,7 +1,7 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/page_header.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/page_header.dart';
+import 'package:tabebak/Constants/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_html/flutter_html.dart';
 

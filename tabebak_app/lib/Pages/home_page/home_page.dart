@@ -1,15 +1,14 @@
 import 'dart:io';
 
-import 'package:clinic_dr_alla/Components/custom_massage/custom_massage.dart';
-import 'package:clinic_dr_alla/Components/tabebak_nav_bar.dart';
-import 'package:clinic_dr_alla/Pages/ads/premium_ad_window.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/account-screen/account-screen.dart';
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/main_screen.dart';
-import 'package:clinic_dr_alla/Pages/places/places_page.dart';
-import 'package:clinic_dr_alla/Pages/reels/reels_screen.dart';
-import 'package:clinic_dr_alla/Pages/search/search_page.dart';
-import 'package:clinic_dr_alla/data/models.dart';
-import 'package:clinic_dr_alla/data/repository.dart';
+import 'package:tabebak/Components/custom_massage/custom_massage.dart';
+import 'package:tabebak/Components/tabebak_nav_bar.dart';
+import 'package:tabebak/Pages/home_page/tabs/account-screen/account-screen.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/main_screen.dart';
+import 'package:tabebak/Pages/places/places_page.dart';
+import 'package:tabebak/Pages/reels/reels_screen.dart';
+import 'package:tabebak/Pages/search/search_page.dart';
+import 'package:tabebak/data/models.dart';
+import 'package:tabebak/data/repository.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -46,12 +45,6 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
     WidgetsBinding.instance.addObserver(this);
     _visited.add(_index);
     loadData();
-    // A running premium ad opens once the home screen has settled.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      Future.delayed(const Duration(milliseconds: 900), () {
-        if (mounted) maybeShowPremiumAd(context);
-      });
-    });
   }
 
   void loadData() async {
@@ -66,28 +59,9 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
     super.dispose();
   }
 
-  /// When the user left the app; null while they're in it.
-  DateTime? _leftAt;
-
-  /// Back after at least this long counts as entering the app again, so the
-  /// sponsor opens; a quick glance at another app doesn't.
-  static const _awayForSponsor = Duration(seconds: 30);
-
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused || state == AppLifecycleState.hidden) {
-      _leftAt ??= DateTime.now();
-    }
-    if (state == AppLifecycleState.resumed) _returned();
-  }
-
-  Future<void> _returned() async {
-    final away = _leftAt == null ? Duration.zero : DateTime.now().difference(_leftAt!);
-    _leftAt = null;
-    await _refreshFromDashboard();
-    if (mounted && away >= _awayForSponsor) {
-      maybeShowPremiumAd(context, returning: true);
-    }
+    if (state == AppLifecycleState.resumed) _refreshFromDashboard();
   }
 
   /// Dashboard edits reach an open app when the user returns to it or

@@ -1,5 +1,5 @@
-import 'package:clinic_dr_alla/Local/Database/database.dart';
-import 'package:clinic_dr_alla/Local/Model/FavoriteItem/FavoriteItem.dart';
+import 'package:tabebak/Local/Database/database.dart';
+import 'package:tabebak/Local/Model/FavoriteItem/FavoriteItem.dart';
 import 'package:flutter/material.dart';
 
 class FavoriteProvider extends ChangeNotifier {

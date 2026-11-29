@@ -1,5 +1,5 @@
-import 'package:clinic_dr_alla/Pages/home_page/tabs/main_screen/jobs_banner.dart';
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/Pages/home_page/tabs/main_screen/jobs_banner.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

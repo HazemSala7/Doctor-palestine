@@ -1,5 +1,5 @@
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/model/slider_model.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/model/slider_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_image_slideshow/flutter_image_slideshow.dart';
 import 'package:fancy_shimmer_image/fancy_shimmer_image.dart';

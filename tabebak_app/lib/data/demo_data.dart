@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter/material.dart';
 
 /// Local test data so every screen can be exercised without the backend.

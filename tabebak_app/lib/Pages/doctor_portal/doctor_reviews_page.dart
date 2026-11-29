@@ -1,12 +1,12 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/brand_widgets.dart';
-import 'package:clinic_dr_alla/Components/page_header.dart';
-import 'package:clinic_dr_alla/Constants/app_theme.dart';
-import 'package:clinic_dr_alla/Pages/booking/booking_widgets.dart';
-import 'package:clinic_dr_alla/Pages/doctor_portal/doctor_login_page.dart';
-import 'package:clinic_dr_alla/Pages/reviews/review_widgets.dart';
-import 'package:clinic_dr_alla/data/booking.dart';
-import 'package:clinic_dr_alla/data/reviews.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/brand_widgets.dart';
+import 'package:tabebak/Components/page_header.dart';
+import 'package:tabebak/Constants/app_theme.dart';
+import 'package:tabebak/Pages/booking/booking_widgets.dart';
+import 'package:tabebak/Pages/doctor_portal/doctor_login_page.dart';
+import 'package:tabebak/Pages/reviews/review_widgets.dart';
+import 'package:tabebak/data/booking.dart';
+import 'package:tabebak/data/reviews.dart';
 import 'package:flutter/material.dart';
 
 /// The signed-in doctor's published reviews; they can reply to each.

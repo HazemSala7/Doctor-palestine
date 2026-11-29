@@ -1,4 +1,4 @@
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/data/models.dart';
 
 /// Advertisement `type` (as the dashboard stores it) => the listing it opens.
 const _adKinds = {

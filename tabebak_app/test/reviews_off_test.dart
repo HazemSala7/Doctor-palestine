@@ -1,4 +1,4 @@
-import 'package:clinic_dr_alla/data/models.dart';
+import 'package:tabebak/data/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

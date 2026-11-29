@@ -1,6 +1,6 @@
-import 'package:clinic_dr_alla/Components/animations/animations.dart';
-import 'package:clinic_dr_alla/Components/animations/effects.dart';
-import 'package:clinic_dr_alla/Components/ui_kit.dart';
+import 'package:tabebak/Components/animations/animations.dart';
+import 'package:tabebak/Components/animations/effects.dart';
+import 'package:tabebak/Components/ui_kit.dart';
 import 'package:flutter/material.dart';
 
 /// Gradient page header with a back button, a big title and a floating emoji.
